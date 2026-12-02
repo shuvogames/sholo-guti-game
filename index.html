@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ষোলো গুটি</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h3>ষোলো গুটি (১৬ গুটি)</h3>
+<div class="controls">
+  <select id="gameMode" onchange="resetGame()">
+    <option value="hard">কম্পিউটার: কঠিন (Hard)</option>
+    <option value="easy">কম্পিউটার: সহজ (Easy)</option>
+    <option value="pvp">বন্ধুর সাথে (২ প্লেয়ার)</option>
+  </select>
+  <button id="soundBtn" onclick="toggleSound()">সাউন্ড: চালু</button>
+  <button onclick="resetGame()">নতুন গেম</button>
+  <button id="endTurnBtn" onclick="endTurn()">চাল শেষ</button>
+</div>
+<div id="status">লাল দলের চাল</div>
+<canvas id="board" width="460" height="720"></canvas>
+<script src="script.js"></script>
+</body>
+</html>
